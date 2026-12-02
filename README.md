@@ -50,9 +50,17 @@ B.Tech – Computer Science and Engineering
 - **NLP Sentiment Engine:** VADER SentimentIntensityAnalyzer — local processing, zero data transmission.
 - **Coping Toolkit:** Interactive 4-7-8 breathing pacer with dynamic animation, 5-4-3-2-1 sensory grounding exercise, positive affirmation deck.
 - **Guardian Dashboard:** Longitudinal trend charts, rolling averages, subscale risk breakdown, distress alerts — privacy-preserving (Section 9 DPDP Act compliant).
-- **Dual Interface Deployments:** Modern full-stack Web App (FastAPI + React 18 + Tailwind/Lucide/Recharts) and standalone Streamlit application.
+- **Dual Interface Deployments:** Modern full-stack Web App (FastAPI + React 19 + Tailwind/Lucide/Recharts) and standalone Streamlit application.
 - **Crisis Referral:** Childline 1098, Tele-MANAS 14416, NIMHANS, iCall TISS.
 - **Automated Test Suite:** 15 comprehensive unit tests covering endpoints, authentication, ML inference, and assessment evaluation.
+
+---
+
+## Final Report & Publication Status
+
+- **Final Project Report:** [`report/MindBridge_Final_Project_Report.pdf`](report/MindBridge_Final_Project_Report.pdf) (Presidency University, Bengaluru — December 2026; Viva-voce Examination: 28-11-2026).
+- **Journal Publication (IJERT):** Manuscript *"MindBridge: An AI-Augmented Non-Clinical Surveillance, Standardized Assessment, and Well-being Tracking Platform for Children Using Machine Learning, NLP, and Validated Pediatric Psychometrics"* passed initial screening and was accepted for further publication processing in **IJERT** (Manuscript ID: `IJERTV15IS111613`, Vol. 15, Issue 11, November 2026). LaTeX source: [`latex/main.tex`](latex/main.tex) | Overleaf bundle: [`MindBridge_Research_Paper_Overleaf.zip`](MindBridge_Research_Paper_Overleaf.zip).
+- **Report Screenshots & Inventory:** [`MindBridge_Report_Screenshots/`](MindBridge_Report_Screenshots/) and [`MindBridge_Report_Screenshots.zip`](MindBridge_Report_Screenshots.zip) (34 high-resolution captures across UI, PSC-17, Guardian Analytics, Swagger API, ML evaluation, and unit tests, cataloged in [`SCREENSHOT_INVENTORY.md`](MindBridge_Report_Screenshots/SCREENSHOT_INVENTORY.md)).
 
 ---
 
@@ -163,8 +171,12 @@ python -m unittest discover -s tests
 │   └── Review_1_Mini_Project_Presentation.pptx  # Phase 1 review presentation
 │
 ├── report/
+│   ├── MindBridge_Final_Project_Report.pdf       # Final B.Tech project report (December 2026)
 │   ├── Phase_1_Project_Report.md                 # Complete Phase 1 academic report
 │   └── Phase_2_Research_Paper_Draft.md           # IEEE-format research paper draft
+│
+├── MindBridge_Report_Screenshots/                # 34 high-res report screenshots + SCREENSHOT_INVENTORY.md
+├── MindBridge_Report_Screenshots.zip             # Packaged screenshot archive for report
 │
 └── diagrams/
     ├── system_architecture.png                   # 5-tier system architecture diagram
@@ -176,7 +188,7 @@ python -m unittest discover -s tests
 
 | Component | Technology |
 |---|---|
-| Frontend Web App | React 18, Vite, Lucide React, Recharts, Vanilla CSS Design System |
+| Frontend Web App | React 19, Vite, Lucide React, Recharts, Tailwind CSS |
 | Backend REST API | FastAPI, Uvicorn, SQLite, SQLAlchemy, Pydantic |
 | Streamlit App | Streamlit ≥ 1.35 |
 | ML Library | scikit-learn ≥ 1.4 (Random Forest + StandardScaler) |
